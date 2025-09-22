@@ -1,0 +1,6 @@
+flutter_icons:
+  android: true
+  ios: false  # Opcional: desactiva iOS si solo necesitas Android
+  image_path: "assets/carro-deportivo.png"
+  adaptive_icon_background: "#2E2E2E"  # Fondo para íconos adaptables (Android 8+)
+  min_sdk_android: 21  # Asegura compatibilidad

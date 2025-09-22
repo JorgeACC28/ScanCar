@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "715515566084",
+    "project_id": "tecite-a9f44",
+    "storage_bucket": "tecite-a9f44.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:715515566084:android:8909b800ec519e241f7d51",
+        "android_client_info": {
+          "package_name": "com.example.scancar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkHRwLrAmWZqWCCb3ZjDJMQ-feyrnm8tk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
